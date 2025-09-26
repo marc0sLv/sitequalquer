@@ -1,0 +1,204 @@
+ body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      
+    }
+
+    /* Estilo da barra de navegação */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(to right, #0569a3, #02b6fd);
+      padding: 15px 30px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+
+    /* Nome/logo */
+    .navbar .logo {
+      color: #fff;
+      font-size: 22px;
+      font-weight: bold;
+      font-family: serif;
+      letter-spacing: 2px;
+    }
+
+    /* Links do menu */
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+      gap: 20px;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 16px;
+      padding: 8px 12px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    /* Hover nos links */
+    .navbar ul li a:hover {
+      background-color: #02376b;
+    }
+
+    .levimg img {
+          padding: 1.5%;
+          display: block;
+          align-items: center;
+          margin: 0 auto;
+    }
+
+    .levimg p {
+      text-align: center;
+      font-size: x-small;
+    }
+
+    .box1 h1 {                                
+      text-align: center;
+      font-size: 2.5em;
+      color: #161515;
+      margin-top: 20px;
+      border: 4px solid #ddd;
+      border-radius: 8px;
+      padding: 10px;
+      margin: 10px 3%;
+      box-sizing: border-box;
+    }
+
+    .box2 {
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      padding: 5px;
+      margin: 10px 3%;
+      box-sizing: border-box;
+    }
+
+    .box2 h2 {
+      text-align: justify;
+      font-size: 1.1em;
+      color: #1a1818;
+      margin: 10px 3%;
+    }
+
+    .pointkey {
+      font-size: 1.1em;
+      color: #312f2f;
+      border: 4px solid #ddd;
+      border-radius: 8px;
+      text-align: center;
+      padding: 10px;
+      margin: 20px 3%;
+    }
+
+    .box3 {
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      padding: 5px;
+      margin: 10px 3%;
+      box-sizing: border-box;
+    }
+
+    .point1 {
+      color: #1a1818;
+      text-align: center;
+      margin: 20px 3%;
+      box-sizing: border-box;
+    }
+
+    .point1text {
+      font-size: 1.1em;
+      color: #1a1818;
+      text-align: justify;
+      margin: 20px 3%;
+
+    }
+
+    .point2 {
+      color: #1a1818;
+      text-align: center;
+      margin: 20px 3%;
+      box-sizing: border-box;
+    }
+
+    .point2text {
+      font-size: 1.1em;
+      color: #1a1818;
+      text-align: justify;
+      margin: 20px 3%;
+
+    }
+
+    .point3 {
+      color: #1a1818;
+      text-align: center;
+      margin: 20px 3%;
+      box-sizing: border-box;
+    }
+
+    .point3text {
+      font-size: 1.1em;
+      color: #1a1818;
+      text-align: justify;
+      margin: 20px 3%;
+}
+
+    .img-container {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .img-container img {
+      display: block;
+      height: 150px;
+      width: 300px;
+      margin: 0 auto;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+    }
+
+    .img-container a {
+      display: block;
+      margin-top: 8px;
+      font-size: 0.9em;
+      color: #555;
+      text-decoration: none;
+    }
+
+    .img-container a:hover {
+      text-decoration: underline;
+    }
+
+    h2  {
+      font-size: 1.1em;
+      color: #1a1818;
+      margin: 20px 3%;
+    }
+
+    .conclusao {  
+      font-size: 1.1em;
+      color: #1a1818;
+      text-align: center;
+      margin: 20px 3%;
+       border: 4px solid #ddd;
+      border-radius: 8px;
+      padding: 10px;
+      margin: 10px 3%;
+      box-sizing: border-box;
+    }
+
+    .conclusao-text {
+       font-size: 1.1em;
+      color: #1a1818;
+      text-align: left;
+      margin: 20px 3%;
+       border: 2px solid #ddd;
+      border-radius: 8px;
+      padding: 5px;
+      margin: 10px 3%;
+      box-sizing: border-box;
+    }
